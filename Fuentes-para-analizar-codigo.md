@@ -10,4 +10,7 @@ Retos: entender la connexion entre el SVG y el script
 pero lo veo complejo por ahora.
 https://responsivedesign.is/resources/javascript-jquery/responsive-image-maps
 
+3. Tuto de creación de mapas con SVG muy interesante, lo molesto son algunas librerias jquery.
+http://variabletecnica.com.ve/2012/10/24/mapas-interactivos-con-svg-y-javascript/
+
 
