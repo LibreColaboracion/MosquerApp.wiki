@@ -17,6 +17,8 @@ http://variabletecnica.com.ve/2012/10/24/mapas-interactivos-con-svg-y-javascript
 http://androcode.es/2012/06/osmdroid-introduccion-a-openstreetmap-en-android-osm-parte-i/
 https://github.com/osmdroid/osmdroid
 
+5. Convertidor de html a xml
+http://codebeautify.org/xml-to-html-converter
 
 
 
