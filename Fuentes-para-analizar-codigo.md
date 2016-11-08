@@ -20,7 +20,7 @@ https://github.com/osmdroid/osmdroid
 5. Convertidor de html a xml
 http://codebeautify.org/xml-to-html-converter
 
-6. manejo de la atiqueta <map> y <area>
+6. manejo de la atiqueta < map > y < area >
 https://developer.mozilla.org/es/docs/Web/HTML/Elemento/area 
 
 
