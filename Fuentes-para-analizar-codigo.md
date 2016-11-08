@@ -13,4 +13,9 @@ https://responsivedesign.is/resources/javascript-jquery/responsive-image-maps
 3. Tuto de creación de mapas con SVG muy interesante, lo molesto son algunas librerias jquery.
 http://variabletecnica.com.ve/2012/10/24/mapas-interactivos-con-svg-y-javascript/
 
+4. Guia para usar OSM en aplicaciones android. las dudas es la manipulacion de xml como visualizador, intente convertirlo en htl pero me aparece una tabla que no le veo mucho sentido/
+http://androcode.es/2012/06/osmdroid-introduccion-a-openstreetmap-en-android-osm-parte-i/
+
+
+
 
