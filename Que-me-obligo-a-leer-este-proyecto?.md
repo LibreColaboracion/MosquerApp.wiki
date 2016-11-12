@@ -8,4 +8,6 @@ Basicamente el reto es tener bases en javascript, pero la contruccion de la "maq
 
 4. tengo tarea con un tema de ubicar unos puntos, que segun carlos r, se soluciona con etiqueta mapa.
 
+5. Manejar mejor los fork de git, sobre todo para fusionarlos.
+
 tratare de segir contando mi camino.
