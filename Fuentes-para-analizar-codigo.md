@@ -23,4 +23,8 @@ http://codebeautify.org/xml-to-html-converter
 6. manejo de la atiqueta < map > y < area >
 https://developer.mozilla.org/es/docs/Web/HTML/Elemento/area 
 
+7. Fuentes para entender manejo de CSS para SVG
+https://css-tricks.com/using-svg/
+https://www.smashingmagazine.com/2014/11/styling-and-animating-svgs-with-css/
+http://polaridad.es/javascript-grafico-svg-sensor-internet-de-las-cosas-iot/
 
