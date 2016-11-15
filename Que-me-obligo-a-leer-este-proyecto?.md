@@ -11,3 +11,8 @@ Basicamente el reto es tener bases en javascript, pero la contruccion de la "maq
 5. Manejar mejor los fork de git, sobre todo para fusionarlos.
 
 tratare de segir contando mi camino.
+
+
+14/11/2016
+Leyendo sobre el API de google y java scrip, veo que la implementacion es relativamente sencila, todo fluyo muy bien  en entorno web, pero al compilar el mapa me dio lio para la visualizacion, perdi mucho tiempo en esto y aun no logro hacer que se vea en mi cel.
+
