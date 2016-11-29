@@ -16,3 +16,14 @@ tratare de segir contando mi camino.
 14/11/2016
 Leyendo sobre el API de google y java scrip, veo que la implementacion es relativamente sencila, todo fluyo muy bien  en entorno web, pero al compilar el mapa me dio lio para la visualizacion, perdi mucho tiempo en esto y aun no logro hacer que se vea en mi cel.
 
+
+
+29/11/2016
+La idea es usar un SVG para ubicar puntos en el espacio de un mapa, cada punto debe responder un onclick que mostrara el contenido en una ventana detalles en la parte inferior mas el zoom de la galeria sobre el mismo mapa.
+
+de todas las formas que existen "incrustar" un svg, las mas tradicionales impiden su edicion o manipulacion, y solo dan un trati al svg como imagen png o jpg.
+
+para intentar manipular el svg desde java script encontre la forma, pero NO funciona por que la orden contentDocument no trabaja en chrome por seguridad.
+
+estoy considerando trabajar con el SVG  y su codigo directo en el html para poder trabajarlo.
+
